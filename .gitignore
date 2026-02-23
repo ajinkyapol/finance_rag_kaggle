@@ -1,0 +1,17 @@
+# environment
+myenv/
+.env
+
+# cache
+__pycache__/
+*.pyc
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
