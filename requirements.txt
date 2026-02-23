@@ -1,0 +1,9 @@
+tiktoken
+numpy
+tqdm
+openai
+dotenv
+langchain
+langchain-openai
+langchain-text-splitters
+langchain-community
