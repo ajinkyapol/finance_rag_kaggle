@@ -15,3 +15,7 @@ __pycache__/
 
 # OS files
 .DS_Store
+# retrieval pipeline artifacts
+chroma_db/
+.cache/
+eval_results/
